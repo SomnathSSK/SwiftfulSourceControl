@@ -14,6 +14,11 @@ struct ContentView: View {
                 .imageScale(.large)
                 .foregroundStyle(.tint)
             Text("Hello, world!")
+            
+            // New button added
+            Button("Click Me!") {
+                // Add business logic here
+            }
         }
         .padding()
     }
